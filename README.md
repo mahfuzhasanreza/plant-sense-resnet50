@@ -101,7 +101,7 @@ Here’s your updated **Team Members & Contributions** table based on your detai
 
 | Name                  | Role                        | Contribution                                                                                             |
 | --------------------- | --------------------------- | -------------------------------------------------------------------------------------------------------- |
-| **Mahfuz Hasan Reza** | Team Lead & ESP32 Developer | Developed code for ESP32 and ESP32-CAM, managed overall project workflow, and documented implementation. |
+| **Mahfuz Hasan Reza** | ESP32 Developer | Developed code for ESP32 and ESP32-CAM, managed overall project workflow, and documented implementation. |
 | **Provat Kundu**      | ML Model Developer          | Trained the ResNet50 model on the PlantVillage dataset and optimized it for TFLite FP16.                 |
 | **Sumaiya Supti**     | Researcher & Pi Developer   | Conducted research and developed code for Raspberry Pi integration.                                      |
 | **Fahmida**           | Hardware Specialist         | Set up hardware components and ensured correct interfacing with ESP32 and Pi systems.                    |
