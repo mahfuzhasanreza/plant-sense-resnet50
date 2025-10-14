@@ -59,7 +59,7 @@ plant-disease-resnet50/
    ```bash
    git clone https://github.com/<your-username>/plant-disease-resnet50.git
    cd plant-disease-resnet50/app
-````
+   ```
 
 2. **Install dependencies:**
 
